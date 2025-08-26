@@ -1,0 +1,20 @@
+server:
+    port: 8761
+
+spring:
+  application:
+    name: discovery-registry
+
+eureka:
+  client:
+    register-with-eureka: false   # Eureka server does NOT register itself
+    fetch-registry: false          # Eureka server does NOT fetch registry from others
+  server:
+    response-cache-update-interval-ms: 5000
+    eviction-interval-timer-in-ms: 5000
+    renewal-percent-threshold: 0.85
+    wait-time-in-ms-when-sync-empty: 0  # Optional, reduces startup wait time
+
+logging:
+  level:
+    com.netflix.discovery: INFO
