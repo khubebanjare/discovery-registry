@@ -18,3 +18,9 @@ eureka:
 logging:
   level:
     com.netflix.discovery: INFO
+
+info:
+  app:
+    name: "${spring.application.name}"
+    description: "Eureka Discovery Server for service registration and discovery"
+    version: "1.0.0"
